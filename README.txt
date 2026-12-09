@@ -37,12 +37,7 @@ Whether you are a PvP sweat or just want your game to look clean, this pack has 
 3. Apply the resource pack in your world settings or global resources.
 4. **Important:** Go to the pack settings in-game and select your favorite color subpack!
 
-## 📸 Screenshots
 
-<!-- ЗАМЕНИ ССЫЛКИ НА СВОИ КАРТИНКИ -->
-| Inventory (Heavy) | Menu (Lilac) |
-| :---: | :---: |
-| ![Inventory](ССЫЛКА_НА_КАРТИНКУ_1) | ![Menu](ССЫЛКА_НА_КАРТИНКУ_2) |
 
 ## 👤 Credits
 
